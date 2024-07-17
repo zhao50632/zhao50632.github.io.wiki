@@ -29,7 +29,7 @@ sudo yum-config-manager \
 
 设置Docker开机自启动 `sudo systemctl enable docker`
 
-设置镜像源 ？？？
+设置镜像源 - todo
 
 5. 使用Docker 安装Mysql
 `sudo docker pull mysql:latest`
@@ -44,7 +44,8 @@ docker run -p 3306:3306 --name mysql \
 -d mysql:8.0.31
 ```
 
-![输入图片说明](../imgs/mysql_setting.png)
+![image](https://github.com/user-attachments/assets/b1c93170-8ef7-497c-9a92-02e463125663)
+
 
 6. 常用的Docker指令
 
